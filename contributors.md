@@ -122,6 +122,7 @@ December Phase Contributors
 | Sameer | s4meer-dev | KLH University |
 | Subham Kundu | SK-boolean | TMSL |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
+| Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
 
 
 <!-- ADD ABOVE THIS -->
