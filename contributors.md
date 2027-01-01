@@ -27,6 +27,7 @@ January Phase Contributors
 | Aritra Maji | aristra-byte | IIIT Allahabad |
 | Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
 <!-- ADD ABOVE THIS -->
+| Abhinav Nair | Ohyesabhi28 | Amrita Vishwa Vidyapeetham |
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
 --------------------------------------------------------------------------------------------------------------
