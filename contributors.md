@@ -26,6 +26,7 @@ January Phase Contributors
 | Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
 | Aritra Maji | aristra-byte | IIIT Allahabad |
 | Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
+| Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
@@ -122,7 +123,7 @@ December Phase Contributors
 | Sameer | s4meer-dev | KLH University |
 | Subham Kundu | SK-boolean | TMSL |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
-| Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
+
 
 
 <!-- ADD ABOVE THIS -->
