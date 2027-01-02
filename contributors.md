@@ -117,6 +117,7 @@ December Phase Contributors
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
+| Abhay Shanker Manas | Abhay-3287 | Chandigarh University  |
 | Samruddhi Bhingardeve | bhingardevesamruddhi-svg | IIITDM Jabalpur |
 | Shreya Rishishwar | shreyagitctrl | IIIT Allahabad |
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
