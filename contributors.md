@@ -29,6 +29,7 @@ January Phase Contributors
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Karan Nayal | kiyansh13karan | Graphic Era Hill University |
 <!-- ADD ABOVE THIS -->
+| Abhinav Nair | Ohyesabhi28 | Amrita Vishwa Vidyapeetham |
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
 --------------------------------------------------------------------------------------------------------------
