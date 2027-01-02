@@ -27,6 +27,7 @@ January Phase Contributors
 | Aritra Maji | aristra-byte | IIIT Allahabad |
 | Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
+| Karan Nayal | kiyansh13karan | Graphic Era Hill University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
